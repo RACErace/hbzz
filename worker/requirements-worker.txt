@@ -1,0 +1,10 @@
+paddleocr>=3.5.0
+paddlepaddle-gpu>=3.3.1
+opencv-contrib-python>=4.10.0
+mss>=10.0.0
+pywin32>=308
+pygetwindow>=0.0.9
+pydirectinput>=1.0.4
+rapidfuzz>=3.14.0
+pyinstaller>=6.14.0
+

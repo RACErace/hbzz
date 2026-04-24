@@ -1,0 +1,12 @@
+{
+  "referenceResolution": [2560, 1440],
+  "templates": {
+    "battleBackButton": {
+      "source": "reference/09.png",
+      "crop": [0, 46, 150, 130],
+      "searchRegion": [0, 0, 0.18, 0.18],
+      "threshold": 0.72
+    }
+  }
+}
+
